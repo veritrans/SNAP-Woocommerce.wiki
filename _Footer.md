@@ -1,1 +1,2 @@
-You know what... read this Wiki, and you don't need support help to integrate your wordpress + woocommerce website with Veritrans.
+You know what... 
+Read this Wiki, and we hope you can integrate to Veritrans faster.
