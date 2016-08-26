@@ -15,9 +15,9 @@
 4. Install and activate the plugin from plugins menu within the WordPress admin panel
 5. Go to **WooCommerce - Settings - Checkout - Midtrans** menu, fill the configuration fields.
 
-- Fill **Title** with text button that you want to display to customer
-- Select **Environment**. `Sandbox` is for testing transaction and `Production` is for real transaction 
-- Fill client and server key. You can find this credential on Veritrans MAP Dashboard.
-- Other configuration are optional.
+    - Fill **Title** with text button that you want to display to customer
+    - Select **Environment**. `Sandbox` is for testing transaction and `Production` is for real transaction 
+    - Fill client and server key. You can find this credential on Veritrans MAP Dashboard.
+    - Other configuration are optional.
 
 
