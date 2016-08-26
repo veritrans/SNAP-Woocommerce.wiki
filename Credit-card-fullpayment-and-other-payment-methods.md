@@ -18,7 +18,8 @@
     - Fill **Title** with text button that you want to display to customer
     - Select **Environment**. `Sandbox` is for testing transaction and `Production` is for real transaction 
     - Fill **Client and Server key**. You can find this credential on Veritrans MAP Dashboard.
-    - Other configuration are optional.
+
+           ![Woo Settings](https://cloud.githubusercontent.com/assets/6572247/18000579/f769912a-6ba8-11e6-903b-058791f11501.png)
 
 ### Veritrans MAP Configuration
 
