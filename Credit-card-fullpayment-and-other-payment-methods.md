@@ -17,7 +17,14 @@
 
     - Fill **Title** with text button that you want to display to customer
     - Select **Environment**. `Sandbox` is for testing transaction and `Production` is for real transaction 
-    - Fill client and server key. You can find this credential on Veritrans MAP Dashboard.
+    - Fill **Client and Server key**. You can find this credential on Veritrans MAP Dashboard.
     - Other configuration are optional.
 
+### Veritrans MAP Configuration
 
+1. Login to your Veritrans MAP Dashboard.
+2. Select your environment (sandbox or production).
+3. Go to **settings - configuration**
+
+    - Insert `http://[your web]/?wc-api=WC_Gateway_Midtrans` as your Payment Notification URL
+    - Insert `http://[your web]/?wc-api=WC_Gateway_Midtrans` as your Finish, Pending and Error Redirect URL
