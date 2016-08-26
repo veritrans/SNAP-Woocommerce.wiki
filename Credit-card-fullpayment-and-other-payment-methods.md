@@ -1,5 +1,3 @@
-# Credit card fullpayment and other payment methods
-
 ## Instalation
 
 ### Minimum Requirement
