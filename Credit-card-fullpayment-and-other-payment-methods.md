@@ -1,4 +1,4 @@
-## Instalation
+## Installation
 
 ### Minimum Requirement
 
@@ -7,7 +7,7 @@
 - PHP v5.4 or greater
 - MySQL v5.0 or greater
 
-### Manual Instalation
+### Manual Installation
 
 1. Download the plugin from this repository.
 2. Extract the plugin, then rename the modules folder as **midtrans-woocommerce**.
