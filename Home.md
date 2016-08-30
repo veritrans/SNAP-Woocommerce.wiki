@@ -2,13 +2,13 @@
 
 ## What is Snap?
 
-SNAP is our new product. With SNAP, payment page will show as popup in your website (no redirect). Please check our demo [here](https://demo.veritrans.co.id)
+SNAP is our latest invention. By using SNAP, payment page will appear as a pop-up display in your webpage instead of redirecting customers to our website. Try our product[here](https://demo.veritrans.co.id)!
 
-## What is SNAP-Woocommerce?
+## What is SNAP-WooCommerce?
 
-SNAP-Woocomerce is a plugin we create to help merchant integrate with Veritrans faster. You need to know we create this plugin for general purpose, if you have any special needs feel free to fork and customize the plugin.
+SNAP-WooCommerce is a plugin created for a faster merchant integration process with Veritrans. In addition, we developed a standardized general plugin in which you can fork to meet your special needs.
 
-## Payment method feature
+## Payment methods featured
 
 1. [Credit card fullpayment and other payment methods](https://github.com/veritrans/SNAP-Woocommerce/wiki/Credit-card-fullpayment-and-other-payment-methods)
 2. [Credit card online and offline installment](https://github.com/veritrans/SNAP-Woocommerce/wiki/Credit-card-online-and-offline-installment)
