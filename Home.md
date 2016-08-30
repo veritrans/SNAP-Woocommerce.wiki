@@ -12,7 +12,7 @@ SNAP-Woocomerce is a plugin we create to help merchant integrate with Veritrans 
 
 1. [Credit card fullpayment and other payment methods](https://github.com/veritrans/SNAP-Woocommerce/wiki/Credit-card-fullpayment-and-other-payment-methods)
 2. [Credit card online and offline installment](https://github.com/veritrans/SNAP-Woocommerce/wiki/Credit-card-online-and-offline-installment)
-3. Credit card BIN and Bank Transfer promo payment
+3. [Credit card BIN and Bank Transfer promo payment](https://github.com/veritrans/SNAP-Woocommerce/wiki/Credit-card-BIN-and-Bank-Transfer-promo-payment)
 4. Credit card MIGS acquiring 
 
 ## Get Help
