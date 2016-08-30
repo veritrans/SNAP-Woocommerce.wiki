@@ -2,7 +2,7 @@ For WooCommerce installment feature, Veritrans provide **All Products Installmen
 
 **All products installment** is an installment feature that can be used, in condition, all of products in your shop can be paid with the same tenor. For this feature, payment with installment can be executed if total amount of one transaction reach the bank minimum amount requirement.
 
-**Note:** We assume you have installed the plugin, Please click [here](https://github.com/veritrans/SNAP-Woocommerce/wiki/Credit-card-fullpayment-and-other-payment-methods) for plugin installation tutorial:
+**Note:** We assume you have installed the plugin, Please click [here](https://github.com/veritrans/SNAP-Woocommerce/wiki/01---Credit-card-fullpayment-and-other-payment-methods) for plugin installation tutorial:
 
 ## Online Installment Configuration
 
