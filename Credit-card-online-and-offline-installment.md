@@ -17,3 +17,6 @@ For WooCommerce installment feature, Veritrans provide **All Products Installmen
 2. Enable feature and fill all necessary information.
 
 ![snap-woo3](https://cloud.githubusercontent.com/assets/6572247/18047236/02f0fda8-6e06-11e6-9031-4efc1372f86b.png)
+
+##### What is CC BIN Number?
+CC BIN Number is The first 6 digits of a credit card number, These identify the institution that issued the card to the card holder.
