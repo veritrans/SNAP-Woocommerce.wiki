@@ -1,6 +1,6 @@
 **Credit card BIN promo** is a feature that allows merchant to offer a promotion deal in accordance with the issuing bank. Merchant can use the first 1-8 digits of the credit card or simply use the bank name to utilize the BIN Promo feature.
 
-**Note:** Assuming you have installed the plugin, you can click [here](https://github.com/veritrans/SNAP-Woocommerce/wiki/01---Credit-card-fullpayment-and-other-payment-methods) for plugin installation tutorial.
+**Note:** If you have not installed the plugin, you can click [here](https://github.com/veritrans/SNAP-Woocommerce/wiki/01---Credit-card-fullpayment-and-other-payment-methods) for plugin installation tutorial.
 
 ## Credit card BIN Promo
 
