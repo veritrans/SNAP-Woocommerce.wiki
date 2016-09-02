@@ -7,7 +7,7 @@
 1. Go to **WooCommerce - Settings - Checkout - Midtrans Promo Payment** menu
 2. Enable feature and fill all necessary information.
 
-![snap-woo4](https://cloud.githubusercontent.com/assets/6572247/18081946/d4cb9cb4-6ec6-11e6-81bf-df8f8e8c0b44.png)
+![snap-woo4](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-woo4.png)
 
 ## Create coupon discount
 
@@ -22,7 +22,7 @@
 6. You can set another field as per your needs. You can modify **expiry date, usage restriction,** and **usage limit**.
 7. Click **publish** button to save your configuration.
 
-![snap-woo5](https://cloud.githubusercontent.com/assets/6572247/18082399/f3ba7558-6ec8-11e6-805a-e671837f2895.png)
+![snap-woo5](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-woo5.png)
 
 ##### What is CC BIN Number?
 CC BIN Number is The first 6 digits of a credit card number, These identify the institution that issued the card to the card holder.
