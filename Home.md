@@ -2,7 +2,7 @@
 
 ## What is Snap?
 
-SNAP is our latest invention. By using SNAP, payment page will appear as a pop-up display in your webpage instead of redirecting customers to our website. Try our product[here](https://demo.veritrans.co.id)!
+SNAP is our latest invention. By using SNAP, payment page will appear as a pop-up display in your webpage instead of redirecting customers to our website. Try our product [here](https://demo.veritrans.co.id)!
 
 ## What is SNAP-WooCommerce?
 
