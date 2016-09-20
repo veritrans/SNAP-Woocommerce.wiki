@@ -9,14 +9,14 @@ For WooCommerce installment feature, Veritrans provide **All Products Installmen
 1. Go to **WooCommerce - Settings - Checkout - Midtrans Online Installment** menu
 2. Enable feature and fill all necessary information.
 
-![snap-woo2](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-woo2.png)
+   ![snap-woo2](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-woo2.png)
 
 ## Offline Installment Configuration
 
 1. Go to **WooCommerce - Settings - Checkout - Midtrans Offline Installment** menu
 2. Enable feature and fill all necessary information.
 
-![snap-woo3](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-woo3.png)
+   ![snap-woo3](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-woo3.png)
 
 ##### What is CC BIN Number?
 CC BIN Number is The first 6 digits of a credit card number, These identify the institution that issued the card to the card holder.
