@@ -17,13 +17,13 @@
 
     - Fill **Title** with text button that you want to display to customer
     - Select **Environment**. `Sandbox` is for testing transaction and `Production` is for real transaction 
-    - Fill **Client and Server key**. You can find this credential on Veritrans MAP Dashboard.
+    - Fill **Client and Server key**. You can find this credential on Midtrans MAP Dashboard.
 
            ![Woo Settings](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-woo1.png)
 
-### Veritrans MAP Configuration
+### Midtrans MAP Configuration
 
-1. Login to your Veritrans MAP Dashboard.
+1. Login to your Midtrans MAP Dashboard.
 2. Select your environment (sandbox or production).
 3. Go to **settings - configuration**
 
