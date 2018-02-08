@@ -13,7 +13,7 @@
 
 1. Go to **WooCommerce - Coupon** menu.
 2. Click **Add Coupon**.
-3. Fill **coupon code** field with `veritrans`.
+3. Fill **coupon code** field with `onlinepromo`.
 4. Choose Discount type as per your desire. <br>
    **Cart % Discount** is to create discount based on a percentage. <br>
    **Cart Discount** is to create discount based on fixed amount.
