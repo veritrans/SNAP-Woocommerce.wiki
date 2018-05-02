@@ -22,7 +22,7 @@
 6. You can set another field as per your needs. You can modify **expiry date, usage restriction,** and **usage limit**.
 7. Click **publish** button to save your configuration.
 
-   ![snap-woo5](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-woo5.png)
+   ![snap-woo5](https://user-images.githubusercontent.com/13027142/39515416-40de9abc-4e24-11e8-98c1-3976903559fd.png)
 
 ##### What is CC BIN Number?
 CC BIN Number is The first 6 digits of a credit card number, These identify the institution that issued the card to the card holder.
