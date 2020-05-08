@@ -13,6 +13,7 @@ SNAP-WooCommerce is a plugin created for a faster merchant integration process w
 1. [Credit card fullpayment and other payment methods](https://github.com/veritrans/SNAP-Woocommerce/wiki/01---Credit-card-fullpayment-and-other-payment-methods)
 2. [Credit card online and offline installment](https://github.com/veritrans/SNAP-Woocommerce/wiki/02---Credit-card-online-and-offline-installment)
 3. [Credit card BIN and Bank Transfer promo payment](https://github.com/veritrans/SNAP-Woocommerce/wiki/03---Credit-card-BIN-and-Bank-Transfer-promo-payment)
+4. [Credit card subscription payment](https://github.com/veritrans/SNAP-Woocommerce/wiki/04---Credit-card-subscription-payment)
 
 ## Get Help
 
