@@ -18,6 +18,7 @@
 ![Subs-Checkout](https://user-images.githubusercontent.com/41278885/81411542-b6f18b00-916c-11ea-872a-c161f3119992.png)
 
 2. Your customer need to tick the **Save Credit Card Details** on the SNAP page and complete the payment.
+
 <img width="402" alt="Subs-Snap_Subs1" src="https://user-images.githubusercontent.com/41278885/81409656-b1df0c80-9169-11ea-85c1-dc47d2341d6f.png">&emsp;<img width="402" alt="Subs-snaps_Subs2" src="https://user-images.githubusercontent.com/41278885/81409669-b73c5700-9169-11ea-8583-2859ad0c7079.png">
 
 3. The recurring payment (due subscription schedule) will automatically deduct based on the previous credit card detail which the customer used to pay the initial subscription payment.
