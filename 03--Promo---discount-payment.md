@@ -1,5 +1,7 @@
 **Midtrans Promo Payment** (for Woocommerce) is a feature that allows merchant to offer a promotion deal in accordance with the payment provider. Merchant can use the first 1-8 digits BINS of card or simply use the payment-type to utilize the Promo feature.
 
+On the checkout page, customer will be presented option to choose for the Promo Payment option. If he choose so, Woocommerce will apply discount (based on Woocommerce coupon config) to the transaction, and then only allow the customer to pay with the Allowed Payment Method within Snap payment page.
+
 **Note:** If you have not installed the plugin, you can follow [Midtrans Snap Woocommerce Plugin installation procedure](https://github.com/veritrans/SNAP-Woocommerce#installation).
 
 ## Credit card BIN Promo
