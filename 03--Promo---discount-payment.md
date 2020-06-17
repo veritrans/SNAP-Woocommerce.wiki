@@ -32,8 +32,10 @@ providing the promo
 5. Fill **Coupon Amount** field with the desired amount (if you choose based on a percentage, for example you can fill it with 20. It means you give a discount 20%).
 6. You can set another field as per your needs. You can modify **expiry date, usage restriction,** and **usage limit**.
 7. Click **publish** button to save your configuration.
+> Note: refer to this article for more explanation on [Woocommerce coupon creation](https://woocommerce.com/posts/coupons-with-woocommerce/). Because it is using Coupon feature from Woocommerce itself.
 
    ![snap-woo5](https://user-images.githubusercontent.com/13027142/39515416-40de9abc-4e24-11e8-98c1-3976903559fd.png)
+
 
 ## Gopay Promo, Bank Transfer Promo, or Other Payment Type
 
