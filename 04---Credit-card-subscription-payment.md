@@ -2,7 +2,11 @@
 
 # Requirement:
 * You must have [**WooCommerce Subscriptions**](https://woocommerce.com/products/woocommerce-subscriptions/) installed on your WordPress online store.
-* You must have mid recurring on your Midtrans account (please contact your Midtrans PIC for further details).
+* You must have recurring acquiring bank MID & Core API feature on your Midtrans account (please contact your Midtrans PIC for further details).
+
+> Note:
+> * WooCommerce might charge you extra fee for using WooCommerce Subscriptions, but it have no relation to Midtrans, and Midtrans does not have any control over their business model. Midtrans scope is to develop capability to process subscription technical-wise, if you choose to use WooCommerce Subscriptions.
+> * Midtrans are not in any way affiliated or endorsing any of WooCommerce products, and are not getting any direct financial benefit from it.
 
 ## Credit Card Subscription Configuration
 
