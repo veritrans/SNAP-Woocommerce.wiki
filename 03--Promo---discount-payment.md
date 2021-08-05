@@ -6,7 +6,7 @@ On the checkout page, customer will be presented option to choose for the Promo 
 
 ## Credit card BIN Promo
 
-1. Go to **WooCommerce - Settings - Payments - Midtrans Promo Payment** menu
+1. Go to **WooCommerce - Settings - Payments - Midtrans Adv: Promo Payment** menu
 2. Enable feature and fill all necessary information.
 
    ![snap-promo](https://user-images.githubusercontent.com/13027142/84732132-14c38f00-afc5-11ea-8318-18e9709aa964.png)
