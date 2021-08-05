@@ -6,14 +6,14 @@ For WooCommerce installment feature, Midtrans provide **All Products Installment
 
 ## Online Installment Configuration
 
-1. Go to **WooCommerce - Settings - Checkout - Midtrans Online Installment** menu
+1. Go to **WooCommerce - Settings - Payments - Midtrans Adv: Online Installment** menu
 2. Enable feature and fill all necessary information.
 
    ![snap-woo2](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-woo2.png)
 
 ## Offline Installment Configuration
 
-1. Go to **WooCommerce - Settings - Checkout - Midtrans Offline Installment** menu
+1. Go to **WooCommerce - Settings - Payments - Midtrans Adv: Offline Installment** menu
 2. Enable feature and fill all necessary information.
 
    ![snap-woo3](https://github.com/yocki-s/image-snap-repo/blob/master/image/snap-woo3.png)
